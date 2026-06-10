@@ -117,7 +117,7 @@ export function findOverlappingSlots(
   return mergeConsecutiveSlots(overlapSlots);
 }
 
-function mergeConsecutiveSlots(slots: OverlapSlot[]): OverlapSlot[] {
+export function mergeConsecutiveSlots(slots: OverlapSlot[]): OverlapSlot[] {
   if (slots.length <= 1) return slots;
   
   const sorted = [...slots].sort((a, b) => 
